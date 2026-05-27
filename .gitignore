@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+
+# Project-specific
+checkpoints/
+logs/
+training_run.log
+*.pt
+analysis_plots/*.tmp
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Internal planning/setup docs (not for public repo)
+_internal/
